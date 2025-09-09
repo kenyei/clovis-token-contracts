@@ -1,2 +1,3 @@
 @openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+@wormhole-foundation/native_token_transfer=lib/native-token-transfers/evm/src
 forge-std/=lib/forge-std/src/

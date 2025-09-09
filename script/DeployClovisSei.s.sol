@@ -4,19 +4,13 @@ pragma solidity ^0.8.29;
 import {Script, console} from "forge-std/Script.sol";
 import {Clovis} from "../src/Clovis.sol";
 
-contract ClovisScript is Script {
+contract DeployClovisSeiScript is Script {
     function run() public {
         uint256 deployerPrivateKey = vm.envUint("PRIVATE_KEY");
         address deployer = vm.addr(deployerPrivateKey);
 
         vm.startBroadcast(deployerPrivateKey);
 
-        // Deploy Clovis token with the following parameters:
-        // - Name: "Yei Finance"
-        // - Symbol: "CLO"
-        // - Decimals: 18
-        // - Initial Supply: 1,000,000,000 tokens
-        // - Owner: deployer address
         Clovis token = new Clovis(
             "Yei Finance",
             "CLO",
